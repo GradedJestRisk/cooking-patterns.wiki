@@ -1,1 +1,3 @@
-Goal: putting into practises cooking patterns, as described by Samin Nosrat i in [https://en.wikipedia.org/wiki/Samin_Nosrat "Salt, Falt, Water, Yeast" ]
+A pet project, whom ultimate goal is to practice both: 
+* cooking patterns, as described by Samin Nosrat in [https://en.wikipedia.org/wiki/Samin_Nosrat "Salt, Falt, Water, Yeast" ];
+* design patterns, through [Agile architecte https://en.wikipedia.org/wiki/Agile_Architecture], supported by TDD & DDD.
